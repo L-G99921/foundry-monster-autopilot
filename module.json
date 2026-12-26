@@ -4,6 +4,7 @@
   "description": "No turno do monstro, lê a ficha, monta o plano e mostra um cartão ao mestre, que confirma com um clique. Para D&D 5e.",
   "version": "0.3.0",
   "authors": [{ "name": "Leandro", "url": "https://github.com/L-G99921" }],
+  "license": "LICENSE",
   "readme": "README.md",
   "url": "https://github.com/L-G99921/foundry-monster-autopilot",
   "bugs": "https://github.com/L-G99921/foundry-monster-autopilot/issues",

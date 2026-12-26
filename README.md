@@ -83,4 +83,4 @@ O código foi escrito com ajuda do Claude, da Anthropic. O módulo não usa IA q
 
 ## Licença
 
-A definir. Este módulo não é oficial nem tem vínculo com a Wizards of the Coast ou a Foundry Gaming.
+[MIT](LICENSE). Este módulo não é oficial nem tem vínculo com a Wizards of the Coast ou a Foundry Gaming.
